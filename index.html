@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <form id="formulario" class="formulario">
+            <h1>Formulário de Cadastro</h1>
+
+            <label for="nome">Nome completo</label>
+            <input id="nome" name="nome" type="text" placeholder="Digite seu nome completo" required>
+
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" placeholder="Digite seu e-mail" required>
+
+            <label for="nascimento">Data de nascimento</label>
+            <input id="nascimento" name="nascimento" type="date" required>
+
+            <label for="genero">Gênero</label>
+            <select id="genero" name="genero" required>
+                <option value="" disabled selected>Selecione uma opção</option>
+                <option value="masculino">Masculino</option>
+                <option value="feminino">Feminino</option>
+                <option value="nao-informar">Prefiro não informar</option>
+            </select>
+
+            <label for="comentarios">Comentários</label>
+            <textarea id="comentarios" name="comentarios" rows="4" placeholder="Digite seus comentários"></textarea>
+
+            <button type="submit">Enviar</button>
+            <p id="mensagem" class="mensagem"></p>
+        </form>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
